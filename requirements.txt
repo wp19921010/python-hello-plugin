@@ -1,0 +1,2 @@
+# Intentionally left empty.
+# This file exists so plugin-platform can identify the repository as Python.
